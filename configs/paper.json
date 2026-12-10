@@ -1,0 +1,196 @@
+{
+  "schema_version": 3,
+  "baseline_package": "../compat/forecast",
+  "baseline_config": "baseline.local.json",
+  "structure_package": "../compat/diagnostics",
+  "output_root": "../runs/paper",
+  "expected_baseline_code_sha256": "d43502c47a76ff2343699fa6200eeac23e4f80fc152b804a443309318f1a0086",
+  "expected_baseline_config_sha256": "27637d07509fe9dbe2b6c627e98357ef2ec89cb5620f2283efd03be9864bb1ac",
+  "expected_structure_code_sha256": "86af17f637ab18d2620a84720e06b55696601e469ed7c4dc5b9e8107230091dd",
+  "periods": {
+    "upstream_fit": [
+      1993,
+      2012
+    ],
+    "upstream_selection": [
+      2013,
+      2013
+    ],
+    "correction_fit": [
+      2014,
+      2017
+    ],
+    "validation": [
+      2018,
+      2018
+    ],
+    "test_seen": [
+      2019,
+      2020
+    ],
+    "later_seen": [
+      2021,
+      2023
+    ]
+  },
+  "lead_days": [
+    1,
+    3,
+    5,
+    7,
+    10
+  ],
+  "initialization_stride_days": 5,
+  "normalization": {
+    "minimum_valid_day_fraction": 0.95
+  },
+  "numerical": {
+    "dates_per_season": 2,
+    "columns_per_stratum": 16,
+    "lead_days": [
+      1,
+      5,
+      10
+    ],
+    "iteration_budgets": [
+      120,
+      500,
+      2000
+    ],
+    "selected_budget": 2000,
+    "strengths": [
+      0,
+      0.25,
+      0.5,
+      1
+    ],
+    "seed": 5129
+  },
+  "repair": {
+    "ct_scale_c": 0.2,
+    "sa_scale_gkg": 0.05,
+    "negative_tolerance_s2": 1e-08,
+    "max_iterations": 2000,
+    "step_limit_scale": 1,
+    "max_ct_change_c": 2,
+    "max_sa_change_gkg": 0.5
+  },
+  "smoothing": {
+    "bracket_iterations": 16,
+    "bisection_iterations": 24,
+    "relative_tolerance": 0.002
+  },
+  "upstream": {
+    "seed": 3407,
+    "base_channels": 24,
+    "batch_size": 2,
+    "patch_lat": 32,
+    "patch_lon": 64,
+    "epochs": 60,
+    "steps_per_epoch": 1000,
+    "validation_samples": 256,
+    "learning_rate": 0.0002,
+    "weight_decay": 0.0001,
+    "gradient_clip": 1,
+    "depth_weight_scale_m": 300,
+    "num_workers": 2,
+    "early_stopping_patience": 10,
+    "checkpoint_every_steps": 100
+  },
+  "pairs": {
+    "columns_per_initialization_lead": 256,
+    "validation_columns_per_initialization_lead": 256,
+    "seed": 5129
+  },
+  "corrector": {
+    "seeds": [
+      3407,
+      5129,
+      2026
+    ],
+    "variants": [
+      "unconstrained",
+      "physical"
+    ],
+    "width": 64,
+    "blocks": 4,
+    "batch_size": 256,
+    "epochs": 40,
+    "steps_per_epoch": 500,
+    "validation_samples": 8192,
+    "learning_rate": 0.0002,
+    "weight_decay": 0.0001,
+    "gradient_clip": 1,
+    "num_workers": 2,
+    "early_stopping_patience": 8,
+    "checkpoint_every_steps": 100,
+    "max_sa_increment_gkg": 0.5,
+    "max_ct_increment_C": 2
+  },
+  "loss": {
+    "SA_scale_gkg": 0.2,
+    "CT_scale_C": 1,
+    "sigma0_scale_kgm3": 0.2,
+    "N2_scale_s2": 0.0001,
+    "layer_scale_m": 20,
+    "temperature_softness_C": 0.03,
+    "density_softness_kgm3": 0.005,
+    "sigma0_weight": 0.2,
+    "N2_weight": 0.5,
+    "layers_weight": 0.2,
+    "stability_weight": 0.01,
+    "increment_weight": 0.0001
+  },
+  "evaluation": {
+    "temperature_thresholds_c": [
+      0.1,
+      0.2,
+      0.5
+    ],
+    "primary_temperature_threshold_c": 0.2,
+    "negative_N2_thresholds_s2": [
+      0,
+      1e-07,
+      1e-06,
+      1e-05
+    ],
+    "depth_bands_m": [
+      [
+        0,
+        50
+      ],
+      [
+        50,
+        200
+      ],
+      [
+        200,
+        500
+      ]
+    ],
+    "subregions": {
+      "west": [
+        140,
+        170
+      ],
+      "central": [
+        170,
+        200
+      ]
+    },
+    "inference_batch_columns": 1024,
+    "observation_split": "validation"
+  },
+  "bootstrap": {
+    "replicates": 1000,
+    "primary_replicates": 5000,
+    "block_days": 28,
+    "seed": 5129
+  },
+  "observations": {
+    "original_EN4_root": "/path/to/EN4",
+    "glorys_profile_catalog": null,
+    "catalog_complete_asserted": false
+  },
+  "explicit_synthetic_test": false
+}

@@ -1,0 +1,469 @@
+{
+  "release": "TS-Ocean_GitHub_20261210",
+  "version": "1.0.0",
+  "prepared_on": "2026-12-10",
+  "license": "MIT",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 88,
+      "sha256": "92b84674d8f94a6a9356cea295b29d1f6aacc78584fadee3f1eadaf2efdb5c70"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 164,
+      "sha256": "ad5af2aeb4b05e2eaa3d4f263cd8dd51ba9c890c195bd7b8bf3d0635dfe0c0fc"
+    },
+    {
+      "path": "CITATION.md",
+      "bytes": 687,
+      "sha256": "da17423e3dd73efef4df35678f78ff53db707e461a3845da7b7cfa3d0064e49e"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1078,
+      "sha256": "402de5c6fe99a374c1f10f1d396094ab8d5d28f5deaee3dedb9ec3a0b6164364"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8592,
+      "sha256": "56e95d61cca1da2a93afc2a9f44059afc616bca1972a323f47b650773bb0f8d9"
+    },
+    {
+      "path": "README_zh.md",
+      "bytes": 2761,
+      "sha256": "89ac03e66a19be385de2d4e51086ab21f18b7f084b528d175dc46b4b7fb5604f"
+    },
+    {
+      "path": "RELEASE_VALIDATION.json",
+      "bytes": 979,
+      "sha256": "6b03ff69306e6e7e22dbe852dd08d3c3596fd1a78fc904ef29400306018b1862"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 854,
+      "sha256": "9da5177f7bd3836d3fef5536b36e6e03bac7f2b2020aad26ec4e3721b01fa011"
+    },
+    {
+      "path": "analysis/map_context.py",
+      "bytes": 1569,
+      "sha256": "7b8838b4ed0b7e70b189f959a589bc5669e33d723dc8a63fe5d13ed91e2ab038"
+    },
+    {
+      "path": "analysis/plot_figure2.py",
+      "bytes": 13672,
+      "sha256": "b623771d110dad5f0622fc27cf7684d85075f28e7cb82e1b30369dcfa537df24"
+    },
+    {
+      "path": "analysis/plot_figure4.py",
+      "bytes": 11584,
+      "sha256": "96e85bb3f161ed8635d37d783b7726a2eb918df99ee913f8760cc315a21baa3b"
+    },
+    {
+      "path": "analysis/plot_figure5.py",
+      "bytes": 19682,
+      "sha256": "07f4a9936037cb05cc8528498f5fd954f06fc6ae1993ee43f5358b35636a7951"
+    },
+    {
+      "path": "analysis/plot_figure6.py",
+      "bytes": 12110,
+      "sha256": "7752800ecc13d39a2b18e864ba72912b7dad349fbcb28a2e5149d5eb72637dfd"
+    },
+    {
+      "path": "analysis/plot_figure7.py",
+      "bytes": 17626,
+      "sha256": "75436e3831d309b99a707738ae0a172da51b5e646bb84d6e44b9944fef53c349"
+    },
+    {
+      "path": "analysis/plot_figure8.py",
+      "bytes": 9810,
+      "sha256": "8f3429b2e23c781a5961abf74bd105578f5b21016f2969cdde583bf48a8f0b43"
+    },
+    {
+      "path": "analysis/plot_intervals_and_supplement.py",
+      "bytes": 5413,
+      "sha256": "650c33fd38d86d1fcbbcb9530a48247a0ce0d68fda2be39166c1314949e93377"
+    },
+    {
+      "path": "analysis/plot_support.py",
+      "bytes": 2025,
+      "sha256": "477162b9379eaa31ec863aed209ebd3291db8d0574f96a7a53edcdc7faf70e59"
+    },
+    {
+      "path": "analysis/prepare_case.py",
+      "bytes": 8023,
+      "sha256": "8cfa54b81e85647215b3d02a1c3fe52238c4114838a93da69d75c118917e4ed8"
+    },
+    {
+      "path": "assets/ne_110m_land.geojson",
+      "bytes": 138160,
+      "sha256": "9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9"
+    },
+    {
+      "path": "compat/diagnostics/structure/__init__.py",
+      "bytes": 107,
+      "sha256": "06c180f1965f14889fc97a19b7972bbbaf6605d21b8b327e0ff5a66d05bf7633"
+    },
+    {
+      "path": "compat/diagnostics/structure/cli.py",
+      "bytes": 6707,
+      "sha256": "abeb4646bb33e4aac4e52bf6bf4e0962fb63abdbaff42c760edcdc7ed8d40b47"
+    },
+    {
+      "path": "compat/diagnostics/structure/common.py",
+      "bytes": 10553,
+      "sha256": "14939a8dc93fb1dfcef2ddee7afab0942aca40494e5bdf2e9e9406e71082ba1b"
+    },
+    {
+      "path": "compat/diagnostics/structure/controls.py",
+      "bytes": 12565,
+      "sha256": "f75a76ad25e3d503815eba9386dc8ac911e7408612269ae70f5761cf0b57c3db"
+    },
+    {
+      "path": "compat/diagnostics/structure/metrics.py",
+      "bytes": 10838,
+      "sha256": "aa0d7a153528e1fe09087c508c50deb3265c36a7d237d9e28f91a6ce0ad3d5c4"
+    },
+    {
+      "path": "compat/diagnostics/structure/observations.py",
+      "bytes": 6709,
+      "sha256": "57957d4fe3fbd1dae57e03c59e9f7fc587b8bf1034df7d90796e370f0a955686"
+    },
+    {
+      "path": "compat/diagnostics/structure/runner.py",
+      "bytes": 12838,
+      "sha256": "bee4667678518e3f705a2da247232172ebe028621bf41d319a0ea42bfd2a4231"
+    },
+    {
+      "path": "compat/diagnostics/structure/summarize.py",
+      "bytes": 14212,
+      "sha256": "c29b1b173fbbe55234dadf57d2de3d46ac2507206d3e727034859f524c957fcd"
+    },
+    {
+      "path": "compat/forecast/tsocean/__init__.py",
+      "bytes": 103,
+      "sha256": "8eefd818fbb0633414e0cbe00fd0b19ec5487e756a4e1971490e69cdc5758464"
+    },
+    {
+      "path": "compat/forecast/tsocean/audit.py",
+      "bytes": 8991,
+      "sha256": "c9408a93ee812edd92d6013a7e903cb2f1b8415a7d3c3becb064963062cebfbd"
+    },
+    {
+      "path": "compat/forecast/tsocean/cache.py",
+      "bytes": 12387,
+      "sha256": "394a226700756b204f68257b4e4822af7e17228e65fa2ca11bf5e3c06060014b"
+    },
+    {
+      "path": "compat/forecast/tsocean/cli.py",
+      "bytes": 2818,
+      "sha256": "2cd85f3ce4c49b0c2080e545423fd550a70c7d209e239ee7b8ae54e1f4a29923"
+    },
+    {
+      "path": "compat/forecast/tsocean/common.py",
+      "bytes": 8237,
+      "sha256": "2c04d77b08953a5b492803b5619705c113777c2fa66fea095aec15d0dcf1b112"
+    },
+    {
+      "path": "compat/forecast/tsocean/config_check.py",
+      "bytes": 801,
+      "sha256": "0a046153135f23f5d37428f44316f5c8ababe8d469cf3f7ba094ebd7ff22102e"
+    },
+    {
+      "path": "compat/forecast/tsocean/dataset.py",
+      "bytes": 4201,
+      "sha256": "e8ffe6065375871a4e07cb7e49597e4882401670ed1934370a3bbd6564f9cac5"
+    },
+    {
+      "path": "compat/forecast/tsocean/evaluate.py",
+      "bytes": 13168,
+      "sha256": "3718d78df4afa01f5197c55cefc6b7abb5dfcedfd58d2c3c8334b57519bb1ddc"
+    },
+    {
+      "path": "compat/forecast/tsocean/model.py",
+      "bytes": 3189,
+      "sha256": "0c269336b69049c66061aeb539d6682f76a9313baa3099b57940e65820fca8f7"
+    },
+    {
+      "path": "compat/forecast/tsocean/physics.py",
+      "bytes": 2377,
+      "sha256": "09997ad67146a4219944bdda50c4a1d96c2847dac23acc2acc5dfe4433972977"
+    },
+    {
+      "path": "compat/forecast/tsocean/predict.py",
+      "bytes": 4323,
+      "sha256": "76fd81921c913a68552e25c0b1c5063d112e39de3fbde4cc8d088d8e8af1582c"
+    },
+    {
+      "path": "compat/forecast/tsocean/train.py",
+      "bytes": 8766,
+      "sha256": "715b8b7f71487465b45260acc38f273ed5b246e3b2dbe773fb66710095da02ae"
+    },
+    {
+      "path": "compat/forecast/vendor/ts_ocean_data/__init__.py",
+      "bytes": 79,
+      "sha256": "a1b8767ade7aa142632b796c8296266ce13fa4a630ad8b37dd3d41d472ec1143"
+    },
+    {
+      "path": "compat/forecast/vendor/ts_ocean_data/cli.py",
+      "bytes": 1986,
+      "sha256": "5e5d931f6520e95a593d7291e63e372ed3e2950f7dd0b2c28400b7cde4c9340b"
+    },
+    {
+      "path": "compat/forecast/vendor/ts_ocean_data/common.py",
+      "bytes": 5756,
+      "sha256": "a5381b01f629446d5a24777e774f324ccf500704ce8e4c8f0926908f89f606d2"
+    },
+    {
+      "path": "compat/forecast/vendor/ts_ocean_data/en4.py",
+      "bytes": 12129,
+      "sha256": "c5565273425a562363fba4a6d3b36ceb599af58b969d01564f8343890fd811b1"
+    },
+    {
+      "path": "compat/forecast/vendor/ts_ocean_data/finalize.py",
+      "bytes": 13456,
+      "sha256": "2ef28c7cb7a8b20dacae01e7b9aff090c3f1136f448bb76365ca5c38f69d7d33"
+    },
+    {
+      "path": "compat/forecast/vendor/ts_ocean_data/fluxes.py",
+      "bytes": 6522,
+      "sha256": "ade64a7e87bbe18c45e83c169986e3a48936b7fbf00a76c06c73e5193dab2afb"
+    },
+    {
+      "path": "compat/forecast/vendor/ts_ocean_data/forcing.py",
+      "bytes": 14765,
+      "sha256": "24c1a061b33abb067e06c5c3566f4c020822079e85fb0251a203ffd8fd212131"
+    },
+    {
+      "path": "compat/forecast/vendor/ts_ocean_data/inventory.py",
+      "bytes": 5436,
+      "sha256": "92ed548f4b923cdeae93c24380a2d5974ce89331e0ce8911a5f8569cea369123"
+    },
+    {
+      "path": "compat/forecast/vendor/ts_ocean_data/ocean.py",
+      "bytes": 5771,
+      "sha256": "8d982acd132f07c808081145acc9c7271b27ec8792a0ee9279505d0aced18cf8"
+    },
+    {
+      "path": "compat/forecast/vendor/ts_ocean_data/physics.py",
+      "bytes": 5371,
+      "sha256": "7d22adfba9dbb825818c0ddf50d52f96b28f03f226ef055575db5be4b5f9858f"
+    },
+    {
+      "path": "configs/baseline.example.json",
+      "bytes": 2283,
+      "sha256": "02529fa43e1d0c21711da292fd6f6fadd8eecb73366be5c93144ba945b231e5a"
+    },
+    {
+      "path": "configs/paper.json",
+      "bytes": 3925,
+      "sha256": "7460a3a8c8f114a3b0dfa6edcb21c7b40545fd6a54e5d892f77fbaccf376ccda"
+    },
+    {
+      "path": "configs/preprocessing.example.json",
+      "bytes": 1673,
+      "sha256": "26a3e248fe37e2c760e1a3428277e761bc088679e50a608b75bad74e185bf8d0"
+    },
+    {
+      "path": "core/tsexp/__init__.py",
+      "bytes": 89,
+      "sha256": "875a172bab58f2154bb4ca1904e3c9eb01fcb7712c9d2a9b07ee1f6de266685d"
+    },
+    {
+      "path": "core/tsexp/cli.py",
+      "bytes": 6829,
+      "sha256": "231c230886bc672c79e17d36f5f0e032fe42e1c00b92e42fe435a0892ecd04ba"
+    },
+    {
+      "path": "core/tsexp/common.py",
+      "bytes": 9603,
+      "sha256": "eb2dbf02b6356ade81e25ad90e34a22c5b2818b153b7517e73479e649b737df4"
+    },
+    {
+      "path": "core/tsexp/data.py",
+      "bytes": 7430,
+      "sha256": "f04c6f675a148717659ac509d5bacb6a5367de759b90795fdf05cde5f0d049ba"
+    },
+    {
+      "path": "core/tsexp/evaluate.py",
+      "bytes": 8200,
+      "sha256": "a413721335c7957982a5b8f31254a52ad88258e8dfe4a516f8d497420c8195af"
+    },
+    {
+      "path": "core/tsexp/governance.py",
+      "bytes": 3125,
+      "sha256": "e9e0953d831c9f9fa29d1f2eec5589251da5641c91d9991d6fcba3002eb83a7f"
+    },
+    {
+      "path": "core/tsexp/network.py",
+      "bytes": 1265,
+      "sha256": "cb2ae18e07601c0e9b748b6307a7adc4d0e9104b30af51a35b12ec19074637ef"
+    },
+    {
+      "path": "core/tsexp/numerical.py",
+      "bytes": 14485,
+      "sha256": "02ad10e5a272c96b493db8a006c902d0cb3d9cfb97c126dad890436c6a04db6d"
+    },
+    {
+      "path": "core/tsexp/observations.py",
+      "bytes": 4396,
+      "sha256": "c371152a4a50d5a7c9d962a4bc7f50c2aa4c7c7f69bc253fe30b53d5bc4199c0"
+    },
+    {
+      "path": "core/tsexp/pairs.py",
+      "bytes": 10748,
+      "sha256": "541ab3697656e946326f4e0ef3c9cd5b3e48e670f48e4c32ba04dd3467b2bc35"
+    },
+    {
+      "path": "core/tsexp/physics_torch.py",
+      "bytes": 6419,
+      "sha256": "01d853de98e80f9656ff187c4135ad0c3097386cfe79adccfedadcaaec1c6412"
+    },
+    {
+      "path": "core/tsexp/predict.py",
+      "bytes": 3741,
+      "sha256": "0e45b43f39aa39f7329755387065d3d94824132343d9a00547d07fcc0821c7e8"
+    },
+    {
+      "path": "core/tsexp/smoke.py",
+      "bytes": 3136,
+      "sha256": "d7bce613d44c99fe9f232f76b280cbad22f410836178cbeacbd7eece73f455b7"
+    },
+    {
+      "path": "core/tsexp/summary.py",
+      "bytes": 10874,
+      "sha256": "24518c6e095c19da879f5500d551bc5cefdbc8ed5e9d0c69541043c5d37e0607"
+    },
+    {
+      "path": "core/tsexp/train.py",
+      "bytes": 10503,
+      "sha256": "494985814672b3f0f87f1c8ba271ca62d0bda96277171b2bab7360a841740a47"
+    },
+    {
+      "path": "docs/AVAILABILITY_TEMPLATE.md",
+      "bytes": 1191,
+      "sha256": "5907d6ce181a0fa37fab2ad08f4228cbc9efc37ad3eeece8c7be3703ebfe53f6"
+    },
+    {
+      "path": "docs/DATA_FORMAT.md",
+      "bytes": 2410,
+      "sha256": "edd152c484d669678a3e1f0aae81a6a7851454ab84811e09e4018df65871a84b"
+    },
+    {
+      "path": "docs/EXPERIMENTS.md",
+      "bytes": 4246,
+      "sha256": "efe299b951492e46bc5272792cad6e48a0f5436db9f64645a3de440285e5c221"
+    },
+    {
+      "path": "docs/UPLOAD_CHECKLIST.md",
+      "bytes": 1206,
+      "sha256": "bc0ce723fd0567453fe169440ca6af3c16ce4a98ae931238c564d56969125c4a"
+    },
+    {
+      "path": "preprocessing/preflight.py",
+      "bytes": 2520,
+      "sha256": "873da1e8ee08a9710ef5ed27928c02f312fb17ab8f728b3ca3581792e6f59901"
+    },
+    {
+      "path": "preprocessing/ts_ocean_batch/__init__.py",
+      "bytes": 85,
+      "sha256": "97aa48c2ca0f865c0745b75a30afb6aa709dc5b9ddd70bb78c1a0b67fa44ff0a"
+    },
+    {
+      "path": "preprocessing/ts_ocean_batch/cli.py",
+      "bytes": 16813,
+      "sha256": "919f4dd266cd44024de3b8dcee430b40e47801ffd379e7be49ac8288465d1d18"
+    },
+    {
+      "path": "preprocessing/ts_ocean_batch/merge.py",
+      "bytes": 7173,
+      "sha256": "3719fc57e5944b9d35d4891a1a6935f649983bb8b6052c3f4a8a9c3fc226762d"
+    },
+    {
+      "path": "preprocessing/ts_ocean_batch/resources.py",
+      "bytes": 4830,
+      "sha256": "59da1cc2309821e7d4918d69972a09314f61eeeeda82ba34739e2dbd7cff1538"
+    },
+    {
+      "path": "provenance/paper_design.json",
+      "bytes": 4870,
+      "sha256": "d786bc40dcc19b7bc0cc639da25f806c9db7627f839922ddf2822a297b5c050c"
+    },
+    {
+      "path": "provenance/source_files.json",
+      "bytes": 28132,
+      "sha256": "8d769474b4b272e482c2f17a7d1f604c3b57f04d47c97d214b38e4e86eac1542"
+    },
+    {
+      "path": "requirements-reproduce.txt",
+      "bytes": 95,
+      "sha256": "e20ee62f993292d7ca67288ed509692e6350091cb59adc8acea08b5ea33d3b2f"
+    },
+    {
+      "path": "requirements-training.txt",
+      "bytes": 68,
+      "sha256": "3355b3b26b7136edf47522cd58deec153983efdf47321de9c06ff8714e7ca55e"
+    },
+    {
+      "path": "scripts/_paths.py",
+      "bytes": 296,
+      "sha256": "91dc24ee1bf408ee01733cf953515c533a211d7321cfaa60907875a7774d59a5"
+    },
+    {
+      "path": "scripts/configure.py",
+      "bytes": 1833,
+      "sha256": "a0159e8ded48fdd738db2642da4db0d2a601cae9c1f637e09048d36a11435a7a"
+    },
+    {
+      "path": "scripts/export_tables.py",
+      "bytes": 2695,
+      "sha256": "c6c6b058940771f2bae57df83fc1aa417c8ddaff1088a08158fd4a2042b3fc03"
+    },
+    {
+      "path": "scripts/rebuild_results.py",
+      "bytes": 6267,
+      "sha256": "580ee75a34f953e5892ab94f9fda5ab6bb8fcb8a2a05279f64c5d07da7c713e8"
+    },
+    {
+      "path": "scripts/recompute_primary.py",
+      "bytes": 1910,
+      "sha256": "48730654c3042e0b8e114fa7dbe79d1fd42578f31f8f7274ae6aa633d1a8a383"
+    },
+    {
+      "path": "scripts/reproduce_figures.py",
+      "bytes": 1568,
+      "sha256": "3e135e7936c2b9a187bc623c08b5affe0cb760bb403a1071dad3b54da4e793d0"
+    },
+    {
+      "path": "scripts/run.py",
+      "bytes": 1245,
+      "sha256": "ff9f5a7622ba375165498dc3cf7ed99aea7d2b73f736242e9ab370c874a171aa"
+    },
+    {
+      "path": "scripts/verify_release.py",
+      "bytes": 977,
+      "sha256": "2c11a5cceb1cadbb21e613303991e1b98a2fdef749e102e9679a6228999852e0"
+    },
+    {
+      "path": "slurm/job.sh",
+      "bytes": 1082,
+      "sha256": "80327e7c252b511b7b9924430e81c832cda46b0c34ecb903aa85073519a7a74a"
+    },
+    {
+      "path": "slurm/submit.sh",
+      "bytes": 1821,
+      "sha256": "f5e217967c70144542ff36403d6d48cbaeedd8533b577baf767f0a9891f10472"
+    },
+    {
+      "path": "tests/conftest.py",
+      "bytes": 305,
+      "sha256": "41c5801b56f3076bc8ce3625afaa298c72ea657f617b3a122fa84421c5e90c4f"
+    },
+    {
+      "path": "tests/test_physics.py",
+      "bytes": 5017,
+      "sha256": "9c658ac7853d6889e55e7fa291554b463d89cb8e31026009e0a3b7d508432dad"
+    }
+  ],
+  "repository_url": "https://github.com/Libx2000/TS-Ocean"
+}

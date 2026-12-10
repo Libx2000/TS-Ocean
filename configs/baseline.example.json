@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "prepared_root": "/path/to/prepared_v1",
+  "cache_root": "/path/to/cache_highres",
+  "run_root": "/path/to/legacy_v1_run",
+  "years": [
+    1993,
+    2023
+  ],
+  "splits": {
+    "train": [
+      1993,
+      2017
+    ],
+    "validation": [
+      2018,
+      2018
+    ],
+    "test_seen": [
+      2019,
+      2020
+    ],
+    "later_seen": [
+      2021,
+      2023
+    ]
+  },
+  "history_days": 3,
+  "lead_days": [
+    1,
+    3,
+    5,
+    7,
+    10
+  ],
+  "max_depth_m": 500,
+  "include_next_depth": true,
+  "core_region": {
+    "west": 140,
+    "east": 200,
+    "south": -10,
+    "north": 10
+  },
+  "ocean_variables": [
+    "thetao",
+    "so",
+    "uo",
+    "vo"
+  ],
+  "use_atmosphere": true,
+  "atmosphere_variables": [
+    "u10",
+    "v10",
+    "u100",
+    "v100",
+    "t2m",
+    "tcc",
+    "sp",
+    "msl",
+    "q_1000",
+    "t_1000",
+    "tau_x_proxy",
+    "tau_y_proxy"
+  ],
+  "physics": {
+    "reference_depth_m": 10,
+    "temperature_threshold_c": 0.2,
+    "temperature_thresholds_c": [
+      0.1,
+      0.2,
+      0.5
+    ],
+    "en4_max_gap_upper_m": 25,
+    "en4_max_gap_deep_m": 100,
+    "blt_definition_status": "candidate_locked_before_new_runs",
+    "barrier_presence_m": 10
+  },
+  "legacy_depths_m": [
+    0.5057600140571594,
+    6.543033599853516,
+    9.822750091552734,
+    19.42980194091797,
+    30.874561309814453,
+    47.21189498901367,
+    69.02168273925781,
+    97.04131317138672,
+    120.0,
+    147.40625,
+    199.7899627685547,
+    244.890625,
+    300.88751220703125,
+    411.7938537597656,
+    508.639892578125
+  ],
+  "audit": {
+    "profiles_per_month": 200,
+    "grid_day_stride": 5
+  },
+  "training": {
+    "seed": 3407,
+    "base_channels": 24,
+    "batch_size": 2,
+    "patch_lat": 32,
+    "patch_lon": 64,
+    "epochs": 60,
+    "steps_per_epoch": 1000,
+    "validation_samples": 256,
+    "learning_rate": 0.0002,
+    "weight_decay": 0.0001,
+    "gradient_clip": 1,
+    "depth_weight_scale_m": 300,
+    "num_workers": 2,
+    "precision": "fp32",
+    "early_stopping_patience": 10,
+    "checkpoint_every_steps": 100
+  },
+  "evaluation": {
+    "initialization_stride_days": 5,
+    "observation_split": "validation",
+    "bootstrap_replicates": 1000,
+    "block_days": 28,
+    "seed": 5129
+  },
+  "allow_partial_prepared": false
+}

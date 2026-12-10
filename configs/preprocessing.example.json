@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "glorys_root": "/path/to/GLORYS_0p5deg",
+  "cra5_root": "/path/to/CRA5",
+  "cra5_code_root": "/path/to/CRA5-main",
+  "cra5_checkpoint": "/path/to/cra5_268v_300k.pth",
+  "en4_root": "/path/to/EN4",
+  "flux_root": null,
+  "output_root": "/path/to/prepared_v1",
+  "years": [
+    1993,
+    2023
+  ],
+  "region": {
+    "west": 135.0,
+    "east": 205.0,
+    "south": -15.0,
+    "north": 15.0
+  },
+  "core_region": {
+    "west": 140.0,
+    "east": 200.0,
+    "south": -10.0,
+    "north": 10.0
+  },
+  "max_depth_m": 1000.0,
+  "include_next_depth": true,
+  "glorys_units_confirmed_from_product": true,
+  "glorys_daily_label": "start_of_UTC_daily_mean",
+  "compression": 2,
+  "reference_depth_m": 10.0,
+  "temperature_threshold_c": 0.2,
+  "blt_definition_status": "candidate_requires_E0_sensitivity",
+  "cra5_variables": [
+    "u10",
+    "v10",
+    "u100",
+    "v100",
+    "t2m",
+    "tcc",
+    "sp",
+    "tp",
+    "msl",
+    "q_1000",
+    "t_1000"
+  ],
+  "cra5_tp_semantics": "unverified",
+  "cra5_attention_backend": "source_default",
+  "cra5_keep_native_hourly": true,
+  "drag_proxy": {
+    "air_density": 1.225,
+    "drag_coefficient": 0.0013
+  },
+  "en4_min_paired_levels": 2,
+  "en4_max_gap_upper_m": 25.0,
+  "en4_max_gap_deep_m": 100.0,
+  "en4_platform_holdout_fraction": 0.2,
+  "en4_split_seed": "TS-Ocean-2026-v1",
+  "train_years": [
+    1993,
+    2017
+  ],
+  "validation_years": [
+    2018,
+    2018
+  ],
+  "test_years": [
+    2019,
+    2020
+  ],
+  "later_years": [
+    2021,
+    2023
+  ],
+  "history_days": 3,
+  "lead_days": [
+    1,
+    3,
+    5,
+    7,
+    10
+  ],
+  "require_atmosphere_for_samples": true,
+  "allow_incomplete_month": false
+}

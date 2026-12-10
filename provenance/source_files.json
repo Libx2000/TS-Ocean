@@ -1,0 +1,492 @@
+[
+  {
+    "source": "experiments_v3/tsexp/cli.py",
+    "source_sha256": "613a061e144c8e5783953cae0b9d7232aa2e04fb8b17278274d1e76622a56009",
+    "release_file": "core/tsexp/cli.py",
+    "release_sha256": "231c230886bc672c79e17d36f5f0e032fe42e1c00b92e42fe435a0892ecd04ba",
+    "adapted": true,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v3/tsexp/common.py",
+    "source_sha256": "eb2dbf02b6356ade81e25ad90e34a22c5b2818b153b7517e73479e649b737df4",
+    "release_file": "core/tsexp/common.py",
+    "release_sha256": "eb2dbf02b6356ade81e25ad90e34a22c5b2818b153b7517e73479e649b737df4",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v3/tsexp/data.py",
+    "source_sha256": "f04c6f675a148717659ac509d5bacb6a5367de759b90795fdf05cde5f0d049ba",
+    "release_file": "core/tsexp/data.py",
+    "release_sha256": "f04c6f675a148717659ac509d5bacb6a5367de759b90795fdf05cde5f0d049ba",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v3/tsexp/evaluate.py",
+    "source_sha256": "a413721335c7957982a5b8f31254a52ad88258e8dfe4a516f8d497420c8195af",
+    "release_file": "core/tsexp/evaluate.py",
+    "release_sha256": "a413721335c7957982a5b8f31254a52ad88258e8dfe4a516f8d497420c8195af",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v3/tsexp/governance.py",
+    "source_sha256": "e9e0953d831c9f9fa29d1f2eec5589251da5641c91d9991d6fcba3002eb83a7f",
+    "release_file": "core/tsexp/governance.py",
+    "release_sha256": "e9e0953d831c9f9fa29d1f2eec5589251da5641c91d9991d6fcba3002eb83a7f",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v3/tsexp/network.py",
+    "source_sha256": "cb2ae18e07601c0e9b748b6307a7adc4d0e9104b30af51a35b12ec19074637ef",
+    "release_file": "core/tsexp/network.py",
+    "release_sha256": "cb2ae18e07601c0e9b748b6307a7adc4d0e9104b30af51a35b12ec19074637ef",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v3/tsexp/numerical.py",
+    "source_sha256": "02ad10e5a272c96b493db8a006c902d0cb3d9cfb97c126dad890436c6a04db6d",
+    "release_file": "core/tsexp/numerical.py",
+    "release_sha256": "02ad10e5a272c96b493db8a006c902d0cb3d9cfb97c126dad890436c6a04db6d",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v3/tsexp/observations.py",
+    "source_sha256": "c371152a4a50d5a7c9d962a4bc7f50c2aa4c7c7f69bc253fe30b53d5bc4199c0",
+    "release_file": "core/tsexp/observations.py",
+    "release_sha256": "c371152a4a50d5a7c9d962a4bc7f50c2aa4c7c7f69bc253fe30b53d5bc4199c0",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v3/tsexp/pairs.py",
+    "source_sha256": "541ab3697656e946326f4e0ef3c9cd5b3e48e670f48e4c32ba04dd3467b2bc35",
+    "release_file": "core/tsexp/pairs.py",
+    "release_sha256": "541ab3697656e946326f4e0ef3c9cd5b3e48e670f48e4c32ba04dd3467b2bc35",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v3/tsexp/physics_torch.py",
+    "source_sha256": "01d853de98e80f9656ff187c4135ad0c3097386cfe79adccfedadcaaec1c6412",
+    "release_file": "core/tsexp/physics_torch.py",
+    "release_sha256": "01d853de98e80f9656ff187c4135ad0c3097386cfe79adccfedadcaaec1c6412",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v3/tsexp/predict.py",
+    "source_sha256": "0e45b43f39aa39f7329755387065d3d94824132343d9a00547d07fcc0821c7e8",
+    "release_file": "core/tsexp/predict.py",
+    "release_sha256": "0e45b43f39aa39f7329755387065d3d94824132343d9a00547d07fcc0821c7e8",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v3/tsexp/smoke.py",
+    "source_sha256": "d7bce613d44c99fe9f232f76b280cbad22f410836178cbeacbd7eece73f455b7",
+    "release_file": "core/tsexp/smoke.py",
+    "release_sha256": "d7bce613d44c99fe9f232f76b280cbad22f410836178cbeacbd7eece73f455b7",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v3/tsexp/summary.py",
+    "source_sha256": "24518c6e095c19da879f5500d551bc5cefdbc8ed5e9d0c69541043c5d37e0607",
+    "release_file": "core/tsexp/summary.py",
+    "release_sha256": "24518c6e095c19da879f5500d551bc5cefdbc8ed5e9d0c69541043c5d37e0607",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v3/tsexp/train.py",
+    "source_sha256": "494985814672b3f0f87f1c8ba271ca62d0bda96277171b2bab7360a841740a47",
+    "release_file": "core/tsexp/train.py",
+    "release_sha256": "494985814672b3f0f87f1c8ba271ca62d0bda96277171b2bab7360a841740a47",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v3/tsexp/__init__.py",
+    "source_sha256": "875a172bab58f2154bb4ca1904e3c9eb01fcb7712c9d2a9b07ee1f6de266685d",
+    "release_file": "core/tsexp/__init__.py",
+    "release_sha256": "875a172bab58f2154bb4ca1904e3c9eb01fcb7712c9d2a9b07ee1f6de266685d",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v1/tsocean/audit.py",
+    "source_sha256": "c9408a93ee812edd92d6013a7e903cb2f1b8415a7d3c3becb064963062cebfbd",
+    "release_file": "compat/forecast/tsocean/audit.py",
+    "release_sha256": "c9408a93ee812edd92d6013a7e903cb2f1b8415a7d3c3becb064963062cebfbd",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v1/tsocean/cache.py",
+    "source_sha256": "394a226700756b204f68257b4e4822af7e17228e65fa2ca11bf5e3c06060014b",
+    "release_file": "compat/forecast/tsocean/cache.py",
+    "release_sha256": "394a226700756b204f68257b4e4822af7e17228e65fa2ca11bf5e3c06060014b",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v1/tsocean/cli.py",
+    "source_sha256": "2cd85f3ce4c49b0c2080e545423fd550a70c7d209e239ee7b8ae54e1f4a29923",
+    "release_file": "compat/forecast/tsocean/cli.py",
+    "release_sha256": "2cd85f3ce4c49b0c2080e545423fd550a70c7d209e239ee7b8ae54e1f4a29923",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v1/tsocean/common.py",
+    "source_sha256": "2c04d77b08953a5b492803b5619705c113777c2fa66fea095aec15d0dcf1b112",
+    "release_file": "compat/forecast/tsocean/common.py",
+    "release_sha256": "2c04d77b08953a5b492803b5619705c113777c2fa66fea095aec15d0dcf1b112",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v1/tsocean/config_check.py",
+    "source_sha256": "0a046153135f23f5d37428f44316f5c8ababe8d469cf3f7ba094ebd7ff22102e",
+    "release_file": "compat/forecast/tsocean/config_check.py",
+    "release_sha256": "0a046153135f23f5d37428f44316f5c8ababe8d469cf3f7ba094ebd7ff22102e",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v1/tsocean/dataset.py",
+    "source_sha256": "e8ffe6065375871a4e07cb7e49597e4882401670ed1934370a3bbd6564f9cac5",
+    "release_file": "compat/forecast/tsocean/dataset.py",
+    "release_sha256": "e8ffe6065375871a4e07cb7e49597e4882401670ed1934370a3bbd6564f9cac5",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v1/tsocean/evaluate.py",
+    "source_sha256": "3718d78df4afa01f5197c55cefc6b7abb5dfcedfd58d2c3c8334b57519bb1ddc",
+    "release_file": "compat/forecast/tsocean/evaluate.py",
+    "release_sha256": "3718d78df4afa01f5197c55cefc6b7abb5dfcedfd58d2c3c8334b57519bb1ddc",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v1/tsocean/model.py",
+    "source_sha256": "0c269336b69049c66061aeb539d6682f76a9313baa3099b57940e65820fca8f7",
+    "release_file": "compat/forecast/tsocean/model.py",
+    "release_sha256": "0c269336b69049c66061aeb539d6682f76a9313baa3099b57940e65820fca8f7",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v1/tsocean/physics.py",
+    "source_sha256": "09997ad67146a4219944bdda50c4a1d96c2847dac23acc2acc5dfe4433972977",
+    "release_file": "compat/forecast/tsocean/physics.py",
+    "release_sha256": "09997ad67146a4219944bdda50c4a1d96c2847dac23acc2acc5dfe4433972977",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v1/tsocean/predict.py",
+    "source_sha256": "76fd81921c913a68552e25c0b1c5063d112e39de3fbde4cc8d088d8e8af1582c",
+    "release_file": "compat/forecast/tsocean/predict.py",
+    "release_sha256": "76fd81921c913a68552e25c0b1c5063d112e39de3fbde4cc8d088d8e8af1582c",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v1/tsocean/train.py",
+    "source_sha256": "715b8b7f71487465b45260acc38f273ed5b246e3b2dbe773fb66710095da02ae",
+    "release_file": "compat/forecast/tsocean/train.py",
+    "release_sha256": "715b8b7f71487465b45260acc38f273ed5b246e3b2dbe773fb66710095da02ae",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v1/tsocean/__init__.py",
+    "source_sha256": "8eefd818fbb0633414e0cbe00fd0b19ec5487e756a4e1971490e69cdc5758464",
+    "release_file": "compat/forecast/tsocean/__init__.py",
+    "release_sha256": "8eefd818fbb0633414e0cbe00fd0b19ec5487e756a4e1971490e69cdc5758464",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v1/vendor/ts_ocean_data/cli.py",
+    "source_sha256": "5e5d931f6520e95a593d7291e63e372ed3e2950f7dd0b2c28400b7cde4c9340b",
+    "release_file": "compat/forecast/vendor/ts_ocean_data/cli.py",
+    "release_sha256": "5e5d931f6520e95a593d7291e63e372ed3e2950f7dd0b2c28400b7cde4c9340b",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v1/vendor/ts_ocean_data/common.py",
+    "source_sha256": "a5381b01f629446d5a24777e774f324ccf500704ce8e4c8f0926908f89f606d2",
+    "release_file": "compat/forecast/vendor/ts_ocean_data/common.py",
+    "release_sha256": "a5381b01f629446d5a24777e774f324ccf500704ce8e4c8f0926908f89f606d2",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v1/vendor/ts_ocean_data/en4.py",
+    "source_sha256": "c5565273425a562363fba4a6d3b36ceb599af58b969d01564f8343890fd811b1",
+    "release_file": "compat/forecast/vendor/ts_ocean_data/en4.py",
+    "release_sha256": "c5565273425a562363fba4a6d3b36ceb599af58b969d01564f8343890fd811b1",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v1/vendor/ts_ocean_data/finalize.py",
+    "source_sha256": "2ef28c7cb7a8b20dacae01e7b9aff090c3f1136f448bb76365ca5c38f69d7d33",
+    "release_file": "compat/forecast/vendor/ts_ocean_data/finalize.py",
+    "release_sha256": "2ef28c7cb7a8b20dacae01e7b9aff090c3f1136f448bb76365ca5c38f69d7d33",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v1/vendor/ts_ocean_data/fluxes.py",
+    "source_sha256": "ade64a7e87bbe18c45e83c169986e3a48936b7fbf00a76c06c73e5193dab2afb",
+    "release_file": "compat/forecast/vendor/ts_ocean_data/fluxes.py",
+    "release_sha256": "ade64a7e87bbe18c45e83c169986e3a48936b7fbf00a76c06c73e5193dab2afb",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v1/vendor/ts_ocean_data/forcing.py",
+    "source_sha256": "24c1a061b33abb067e06c5c3566f4c020822079e85fb0251a203ffd8fd212131",
+    "release_file": "compat/forecast/vendor/ts_ocean_data/forcing.py",
+    "release_sha256": "24c1a061b33abb067e06c5c3566f4c020822079e85fb0251a203ffd8fd212131",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v1/vendor/ts_ocean_data/inventory.py",
+    "source_sha256": "92ed548f4b923cdeae93c24380a2d5974ce89331e0ce8911a5f8569cea369123",
+    "release_file": "compat/forecast/vendor/ts_ocean_data/inventory.py",
+    "release_sha256": "92ed548f4b923cdeae93c24380a2d5974ce89331e0ce8911a5f8569cea369123",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v1/vendor/ts_ocean_data/ocean.py",
+    "source_sha256": "8d982acd132f07c808081145acc9c7271b27ec8792a0ee9279505d0aced18cf8",
+    "release_file": "compat/forecast/vendor/ts_ocean_data/ocean.py",
+    "release_sha256": "8d982acd132f07c808081145acc9c7271b27ec8792a0ee9279505d0aced18cf8",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v1/vendor/ts_ocean_data/physics.py",
+    "source_sha256": "7d22adfba9dbb825818c0ddf50d52f96b28f03f226ef055575db5be4b5f9858f",
+    "release_file": "compat/forecast/vendor/ts_ocean_data/physics.py",
+    "release_sha256": "7d22adfba9dbb825818c0ddf50d52f96b28f03f226ef055575db5be4b5f9858f",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v1/vendor/ts_ocean_data/__init__.py",
+    "source_sha256": "a1b8767ade7aa142632b796c8296266ce13fa4a630ad8b37dd3d41d472ec1143",
+    "release_file": "compat/forecast/vendor/ts_ocean_data/__init__.py",
+    "release_sha256": "a1b8767ade7aa142632b796c8296266ce13fa4a630ad8b37dd3d41d472ec1143",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v2/structure/cli.py",
+    "source_sha256": "abeb4646bb33e4aac4e52bf6bf4e0962fb63abdbaff42c760edcdc7ed8d40b47",
+    "release_file": "compat/diagnostics/structure/cli.py",
+    "release_sha256": "abeb4646bb33e4aac4e52bf6bf4e0962fb63abdbaff42c760edcdc7ed8d40b47",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v2/structure/common.py",
+    "source_sha256": "14939a8dc93fb1dfcef2ddee7afab0942aca40494e5bdf2e9e9406e71082ba1b",
+    "release_file": "compat/diagnostics/structure/common.py",
+    "release_sha256": "14939a8dc93fb1dfcef2ddee7afab0942aca40494e5bdf2e9e9406e71082ba1b",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v2/structure/controls.py",
+    "source_sha256": "f75a76ad25e3d503815eba9386dc8ac911e7408612269ae70f5761cf0b57c3db",
+    "release_file": "compat/diagnostics/structure/controls.py",
+    "release_sha256": "f75a76ad25e3d503815eba9386dc8ac911e7408612269ae70f5761cf0b57c3db",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v2/structure/metrics.py",
+    "source_sha256": "aa0d7a153528e1fe09087c508c50deb3265c36a7d237d9e28f91a6ce0ad3d5c4",
+    "release_file": "compat/diagnostics/structure/metrics.py",
+    "release_sha256": "aa0d7a153528e1fe09087c508c50deb3265c36a7d237d9e28f91a6ce0ad3d5c4",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v2/structure/observations.py",
+    "source_sha256": "57957d4fe3fbd1dae57e03c59e9f7fc587b8bf1034df7d90796e370f0a955686",
+    "release_file": "compat/diagnostics/structure/observations.py",
+    "release_sha256": "57957d4fe3fbd1dae57e03c59e9f7fc587b8bf1034df7d90796e370f0a955686",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v2/structure/runner.py",
+    "source_sha256": "bee4667678518e3f705a2da247232172ebe028621bf41d319a0ea42bfd2a4231",
+    "release_file": "compat/diagnostics/structure/runner.py",
+    "release_sha256": "bee4667678518e3f705a2da247232172ebe028621bf41d319a0ea42bfd2a4231",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v2/structure/summarize.py",
+    "source_sha256": "c29b1b173fbbe55234dadf57d2de3d46ac2507206d3e727034859f524c957fcd",
+    "release_file": "compat/diagnostics/structure/summarize.py",
+    "release_sha256": "c29b1b173fbbe55234dadf57d2de3d46ac2507206d3e727034859f524c957fcd",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v2/structure/__init__.py",
+    "source_sha256": "06c180f1965f14889fc97a19b7972bbbaf6605d21b8b327e0ff5a66d05bf7633",
+    "release_file": "compat/diagnostics/structure/__init__.py",
+    "release_sha256": "06c180f1965f14889fc97a19b7972bbbaf6605d21b8b327e0ff5a66d05bf7633",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "preprocessing_v1/ts_ocean_batch/cli.py",
+    "source_sha256": "919f4dd266cd44024de3b8dcee430b40e47801ffd379e7be49ac8288465d1d18",
+    "release_file": "preprocessing/ts_ocean_batch/cli.py",
+    "release_sha256": "919f4dd266cd44024de3b8dcee430b40e47801ffd379e7be49ac8288465d1d18",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "preprocessing_v1/ts_ocean_batch/merge.py",
+    "source_sha256": "3719fc57e5944b9d35d4891a1a6935f649983bb8b6052c3f4a8a9c3fc226762d",
+    "release_file": "preprocessing/ts_ocean_batch/merge.py",
+    "release_sha256": "3719fc57e5944b9d35d4891a1a6935f649983bb8b6052c3f4a8a9c3fc226762d",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "preprocessing_v1/ts_ocean_batch/resources.py",
+    "source_sha256": "59da1cc2309821e7d4918d69972a09314f61eeeeda82ba34739e2dbd7cff1538",
+    "release_file": "preprocessing/ts_ocean_batch/resources.py",
+    "release_sha256": "59da1cc2309821e7d4918d69972a09314f61eeeeda82ba34739e2dbd7cff1538",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "preprocessing_v1/ts_ocean_batch/__init__.py",
+    "source_sha256": "97aa48c2ca0f865c0745b75a30afb6aa709dc5b9ddd70bb78c1a0b67fa44ff0a",
+    "release_file": "preprocessing/ts_ocean_batch/__init__.py",
+    "release_sha256": "97aa48c2ca0f865c0745b75a30afb6aa709dc5b9ddd70bb78c1a0b67fa44ff0a",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "preprocessing_v1/scripts/preflight.py",
+    "source_sha256": "873da1e8ee08a9710ef5ed27928c02f312fb17ab8f728b3ca3581792e6f59901",
+    "release_file": "preprocessing/preflight.py",
+    "release_sha256": "873da1e8ee08a9710ef5ed27928c02f312fb17ab8f728b3ca3581792e6f59901",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "experiments_v3/tests/test_physics.py",
+    "source_sha256": "9c658ac7853d6889e55e7fa291554b463d89cb8e31026009e0a3b7d508432dad",
+    "release_file": "tests/test_physics.py",
+    "release_sha256": "9c658ac7853d6889e55e7fa291554b463d89cb8e31026009e0a3b7d508432dad",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "manuscript_JGRO_20261026/figure_sources/Figure2/plot_figure2.py",
+    "source_sha256": "d4eeb7946b48ff38e15b8f55201fdee73ae8d3626f6a2162e3b2872c9bd363b1",
+    "release_file": "analysis/plot_figure2.py",
+    "release_sha256": "b623771d110dad5f0622fc27cf7684d85075f28e7cb82e1b30369dcfa537df24",
+    "adapted": true,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "manuscript_JGRO_20261026/figure_sources/Figure4/plot_figure4.py",
+    "source_sha256": "2e8d8ff41f16834c19619814ef866cab82be121ded0581d212f6057a80d7e22e",
+    "release_file": "analysis/plot_figure4.py",
+    "release_sha256": "96e85bb3f161ed8635d37d783b7726a2eb918df99ee913f8760cc315a21baa3b",
+    "adapted": true,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "manuscript_JGRO_20261026/figure_sources/Figure5/plot_figure5.py",
+    "source_sha256": "668873e7b764cc11d523d5d011af93b652fdb247a887743faaad3975eb85366b",
+    "release_file": "analysis/plot_figure5.py",
+    "release_sha256": "07f4a9936037cb05cc8528498f5fd954f06fc6ae1993ee43f5358b35636a7951",
+    "adapted": true,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "manuscript_JGRO_20261026/figure_sources/Figure6/plot_figure6.py",
+    "source_sha256": "667cde3d46051067f0ea33e8300304f677d22d2f40c808ae9a6c6bb4f2e6c762",
+    "release_file": "analysis/plot_figure6.py",
+    "release_sha256": "7752800ecc13d39a2b18e864ba72912b7dad349fbcb28a2e5149d5eb72637dfd",
+    "adapted": true,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "manuscript_JGRO_20261026/figure_sources/Figure7/plot_figure7.py",
+    "source_sha256": "807db0763fceb6000dd38b2f924a79fa1f6bb73a4f686c202d7c2a0deff53665",
+    "release_file": "analysis/plot_figure7.py",
+    "release_sha256": "75436e3831d309b99a707738ae0a172da51b5e646bb84d6e44b9944fef53c349",
+    "adapted": true,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "manuscript_JGRO_20261026/figure_sources/Figure8/plot_figure8.py",
+    "source_sha256": "709552bb7e861d71a2b87764b52f9b9b7ff8fe97516e417f840c6a65f3109703",
+    "release_file": "analysis/plot_figure8.py",
+    "release_sha256": "8f3429b2e23c781a5961abf74bd105578f5b21016f2969cdde583bf48a8f0b43",
+    "adapted": true,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "manuscript_JGRO_20261026/figure_sources/Figure8/map_context.py",
+    "source_sha256": "86651478da7717a2bb99ac372a2162a835880a4b24b115de3b78287899e73c76",
+    "release_file": "analysis/map_context.py",
+    "release_sha256": "7b8838b4ed0b7e70b189f959a589bc5669e33d723dc8a63fe5d13ed91e2ab038",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "manuscript_JGRO_20261026/figure_sources/Figure7/ne_110m_land.geojson",
+    "source_sha256": "9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9",
+    "release_file": "assets/ne_110m_land.geojson",
+    "release_sha256": "9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9",
+    "adapted": false,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  },
+  {
+    "source": "manuscript_JGRO_20261026/figure_sources/Figure7/prepare_case.py",
+    "source_sha256": "745b2cf2bae7691572ebd0070071fd28596227e5a7d9c9c23e31ece1190f7266",
+    "release_file": "analysis/prepare_case.py",
+    "release_sha256": "8cfa54b81e85647215b3d02a1c3fe52238c4114838a93da69d75c118917e4ed8",
+    "adapted": true,
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations",
+    "change": "Portable CLI/package paths and explicit run/cache/baseline config; diagnostic calculations unchanged."
+  },
+  {
+    "source": "manuscript_JGRO_20261026/audit/figures_complete.py",
+    "source_sha256": "f3de2e0517eeef691d827ed55ca3b2c9667efef7118a3e771f670d1363166322",
+    "release_file": "analysis/plot_intervals_and_supplement.py",
+    "release_sha256": "650c33fd38d86d1fcbbcb9530a48247a0ce0d68fda2be39166c1314949e93377",
+    "adapted": true,
+    "change": "Extracted current Figure3 and S1-S2 blocks; obsolete Figure2/4-8 blocks omitted; argument paths added.",
+    "line_endings": "LF in public code; original scientific statements retained except noted CLI/QA entry-point adaptations"
+  }
+]

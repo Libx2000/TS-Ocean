@@ -1,0 +1,32 @@
+{
+  "validated_on": "2026-12-10",
+  "aggregate_tables_rebuilt_and_matched": 20,
+  "quantitative_main_figures_recreated": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "quantitative_main_figure_PNG_pixels_match_reference": true,
+  "supplementary_figures_recreated": [
+    "S1",
+    "S2"
+  ],
+  "primary_endpoints_recomputed_including_validation": 30,
+  "main_tables": 3,
+  "supplementary_tables": 8,
+  "scientific_CPU_tests_passed": 8,
+  "private_home_paths_and_credential_candidates": "none found in selected public text files",
+  "fresh_GPU_training": "not performed during packaging; original run recipe and histories are included",
+  "publication_metadata_to_complete": [
+    "creator names/ORCIDs",
+    "actual GitHub release URL",
+    "assigned Zenodo DOI"
+  ],
+  "original_research_workspace_modified": false,
+  "repository_url": "https://github.com/Libx2000/TS-Ocean",
+  "readme_updated_for_public_repository_on": "2026-12-10"
+}
