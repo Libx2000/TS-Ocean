@@ -48,20 +48,6 @@ python scripts/recompute_primary.py --data ../TS-Ocean_Zenodo_20261210
 
 The commands rebuild 20 aggregate tables, export numeric views for the three main and eight supplementary tables, recreate seven quantitative main figures and Figures S1–S2, and rerun the original 5,000-replicate primary bootstrap. Figure 1 is the static framework schematic copied from the results archive. Platform aliases preserve the grouping used in resampling. The 99.5% intervals adjust ten endpoints separately within each period.
 
-The archived plotting filenames retain their original figure IDs. The current manuscript uses the following order:
-
-| Manuscript figure | Output/archive ID | Content |
-|---|---|---|
-| 1 | Figure1 | Forecast and correction framework |
-| 2 | Figure2 | Forecast skill across lead times |
-| 3 | Figure7 | Barrier-layer spatial structure and regional/threshold comparisons |
-| 4 | Figure8 | Seasonal BLT error maps |
-| 5 | Figure3 | Paired confidence intervals and EN4 comparison |
-| 6 | Figure4 | MLD, ILD, and barrier-presence errors |
-| 7 | Figure5 | Vertical stratification errors and temperature–salinity error decomposition |
-| 8 | Figure6 | Profile-adjustment controls |
-
-Curve smoothing in the spatial/regional figure is a visual guide through the five evaluated leads. Map values remain on the native grid without spatial interpolation. Font appearance can vary across systems; the plotting scripts fall back to DejaVu Sans when Arial or Helvetica is unavailable.
 
 ## Train and evaluate models
 
